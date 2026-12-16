@@ -108,3 +108,30 @@
 - Săptămâna 11 – duminică 3 ian: Pink Magnolia Garden Path & Soft Piano | 2 Hours / Alee cu magnolii roz și pian blând | 2 ore
 - Săptămâna 12 – duminică 10 ian: Forest River Over Smooth Stones & Piano | 3 Hours / Râu de pădure peste pietre netede și pian | 3 ore
 - Săptămâna 13 – duminică 17 ian: Deep Sleep Piano & Ocean Waves | 3 Hours / Pian pentru somn adânc și valurile oceanului | 3 ore
+
+## Shorturi handpan (18, dec 2026 – ian 2027)
+
+Plan complet: `plan-shorturi-handpan.md`. Doar înregistrări proprii.
+
+1. Sunset by the Water | Relaxing Handpan Music / Apus lângă apă | Handpan relaxant
+2. Rain on the Window | Soft Handpan / Ploaie la geam | Handpan blând
+3. City Lights at Dusk | Handpan Calm / Luminile orașului la amurg | Handpan
+4. Winter Morning Light | Relaxing Handpan / Dimineață de iarnă | Handpan
+5. Warm Lights & Handpan | Cozy Evening / Lumini calde și handpan | Seară caldă
+6. Quiet Street Music | Handpan / Muzică liniștită pe stradă | Handpan
+7. Last Sunset of the Year | Handpan / Ultimul apus al anului | Handpan
+8. New Year Calm | Soft Handpan Melody / Calm de an nou | Handpan
+9. Handpan Close-Up | Hands & Sound / Handpan din aproape | Mâini și sunet
+10. By the Sea | Relaxing Handpan Music / La mare | Handpan relaxant
+11. Beach Sunrise | Handpan Calm / Răsărit pe plajă | Handpan
+12. Walking to the Sea | Handpan / Drum spre mare | Handpan
+13. Golden Hour | Relaxing Handpan / Ora de aur | Handpan relaxant
+14. Park Bench Melody | Handpan / Melodie pe o bancă în parc | Handpan
+15. Forest Path | Handpan Calm / Potecă prin pădure | Handpan
+16. Handpan for Sleep | 60 Seconds / Handpan pentru somn | 60 de secunde
+17. One Minute of Peace | Handpan / Un minut de liniște | Handpan
+18. Best of Handpan | Relax Now / Cele mai bune momente | Handpan
+
+## Video lung handpan
+
+- Handpan Music for Sleep & Relaxation | 3 Hours / Muzică de handpan pentru somn și relaxare | 3 ore (copy complet: `video-handpan-lung.md`)
